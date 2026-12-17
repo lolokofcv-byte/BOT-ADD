@@ -1,0 +1,12 @@
+{
+  "name": "bot-add",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "check": "node --check index.js && node --check handlers/accounts.js && node --check handlers/groups.js"
+  },
+  "dependencies": {
+    "@mostakim-fca/v2": "^2.2.3"
+  }
+}

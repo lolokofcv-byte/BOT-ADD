@@ -1,0 +1,11 @@
+node_modules/
+.env
+.env.*
+!.env.example
+appstate*.json
+data/*.json
+*.backup*
+*.before-*
+*.bak*
+backups/
+panel_password.txt
